@@ -1,0 +1,5 @@
+/venv
+site-packages/
+__pycache__/
+/model
+*DS_Store
